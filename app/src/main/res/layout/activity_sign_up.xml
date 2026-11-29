@@ -8,6 +8,9 @@
     android:background="@drawable/gradient"
     tools:context=".SignUp">
 
+
+
+
     <ImageView
         android:src="@drawable/mujer"
         android:id="@+id/mujer"
@@ -32,6 +35,9 @@
         android:orientation="vertical"
         app:layout_constraintGuide_percent="0.8"
         />
+
+
+
 
     <ImageView
         android:src="@drawable/rayo"
@@ -68,6 +74,8 @@
     </com.google.android.material.textfield.TextInputLayout>
 
 
+
+
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/passw"
         android:layout_width="0dp"
@@ -93,6 +101,9 @@
             android:hint="Password"/>
     </com.google.android.material.textfield.TextInputLayout>
 
+
+
+
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/emailLayout"
         android:layout_width="0dp"
@@ -116,6 +127,10 @@
 
     </com.google.android.material.textfield.TextInputLayout>
 
+
+
+
+
     <LinearLayout
         android:id="@+id/linbot1"
         android:layout_marginTop="5dp"
@@ -138,6 +153,10 @@
         </com.google.android.material.button.MaterialButton>
 
     </LinearLayout>
+
+
+
+
     <LinearLayout
         android:id="@+id/linbot2"
         android:layout_marginTop="5dp"
@@ -157,6 +176,9 @@
         </com.google.android.material.button.MaterialButton>
 
     </LinearLayout>
+
+
+
 
     <androidx.constraintlayout.widget.Guideline android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
