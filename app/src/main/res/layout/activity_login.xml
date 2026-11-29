@@ -8,101 +8,104 @@
     android:background="@drawable/gradient"
     tools:context=".Login">
 
-<ImageView
-    android:src="@drawable/mujer"
-    android:id="@+id/mujer"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:scaleType="fitStart"
-    app:layout_constraintBottom_toBottomOf="parent"
-    app:layout_constraintStart_toStartOf="parent"
-/>
+    <ImageView
+        android:id="@+id/mujer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitStart"
+        android:src="@drawable/mujer"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
-<androidx.constraintlayout.widget.Guideline
-    android:id="@+id/leftguide"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    app:layout_constraintGuide_percent="0.2"
-/>
-<androidx.constraintlayout.widget.Guideline
-    android:id="@+id/rightguide"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    app:layout_constraintGuide_percent="0.8"
-/>
-
-<ImageView
-    android:src="@drawable/rayo"
-    android:id="@+id/rayo"
-    android:layout_width="0dp"
-    android:layout_height="80dp"
-    android:layout_marginTop="50dp"
-    app:layout_constraintTop_toTopOf="parent"
-    app:layout_constraintStart_toStartOf="@+id/leftguide"
-    app:layout_constraintEnd_toEndOf="@+id/rightguide"
-    />
-
-<com.google.android.material.textfield.TextInputLayout
-    android:id="@+id/user"
-    android:layout_width="0dp"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="20dp"
-    android:background="#4DFFFFFF"
-    app:startIconDrawable="@drawable/ic_login"
-    app:layout_constraintTop_toBottomOf="@id/rayo"
-    app:layout_constraintStart_toStartOf="@id/leftguide"
-    app:layout_constraintEnd_toEndOf="@id/rightguide"
-    app:boxStrokeWidth="0dp"
-    app:hintEnabled="false"
-    app:boxBackgroundMode="none">
-    <com.google.android.material.textfield.TextInputEditText
-        android:id="@+id/login"
-        android:layout_width="match_parent"
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/leftguide"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:hint="Username"
-        android:inputType="text"/>
-</com.google.android.material.textfield.TextInputLayout>
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.2" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/rightguide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.8" />
+
+    <ImageView
+        android:id="@+id/rayo"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/rayo"
+        app:layout_constraintEnd_toEndOf="@+id/rightguide"
+        app:layout_constraintStart_toStartOf="@+id/leftguide"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/user"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="150dp"
+        android:background="#4DFFFFFF"
+        app:boxBackgroundMode="none"
+        app:boxStrokeWidth="0dp"
+        app:hintEnabled="false"
+        app:layout_constraintEnd_toEndOf="@id/rightguide"
+        app:layout_constraintStart_toStartOf="@id/leftguide"
+        app:layout_constraintTop_toTopOf="@+id/rayo"
+        app:startIconDrawable="@drawable/ic_login"
+        app:startIconMinSize="10dp"
+        app:startIconScaleType="fitCenter">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Username"
+            android:inputType="text" />
+    </com.google.android.material.textfield.TextInputLayout>
 
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/passw"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="2dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="5dp"
         android:background="#4DFFFFFF"
-        app:layout_constraintTop_toBottomOf="@+id/user"
-        app:layout_constraintStart_toStartOf="@id/leftguide"
-        app:layout_constraintEnd_toEndOf="@id/rightguide"
-        app:startIconDrawable="@drawable/ic_key"
-        app:endIconMode="password_toggle"
+        app:boxBackgroundMode="none"
         app:boxStrokeWidth="0dp"
+        app:endIconMode="password_toggle"
         app:hintEnabled="false"
-        app:boxBackgroundMode="none">
+        app:layout_constraintEnd_toEndOf="@id/rightguide"
+        app:layout_constraintStart_toStartOf="@id/leftguide"
+        app:layout_constraintTop_toBottomOf="@+id/user"
+        app:startIconDrawable="@drawable/ic_key"
+        app:startIconMinSize="10dp"
+        app:startIconScaleType="fitCenter">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/pasword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="textPassword"
-            android:hint="Password"/>
+            android:hint="Password"
+            android:inputType="textPassword" />
     </com.google.android.material.textfield.TextInputLayout>
 
     <LinearLayout
         android:id="@+id/linbot1"
-        android:layout_marginTop="5dp"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
         android:orientation="horizontal"
-        app:layout_constraintTop_toBottomOf="@id/passw"
-        app:layout_constraintStart_toStartOf="@id/leftguide"
         app:layout_constraintEnd_toEndOf="@id/rightguide"
-        >
+        app:layout_constraintStart_toStartOf="@id/leftguide"
+        app:layout_constraintTop_toBottomOf="@id/passw">
 
         <com.google.android.material.button.MaterialButton
-            style="@style/button1"
             android:id="@+id/botsign"
+            style="@style/button1"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:text="LOGIN"
@@ -111,28 +114,31 @@
         </com.google.android.material.button.MaterialButton>
 
     </LinearLayout>
+
     <LinearLayout
         android:id="@+id/linbot2"
-        android:layout_marginTop="5dp"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
         android:orientation="horizontal"
-        app:layout_constraintTop_toBottomOf="@id/linbot1"
+        app:layout_constraintEnd_toEndOf="@id/rightguide"
         app:layout_constraintStart_toStartOf="@id/leftguide"
-        app:layout_constraintEnd_toEndOf="@id/rightguide">
+        app:layout_constraintTop_toBottomOf="@id/linbot1">
 
         <com.google.android.material.button.MaterialButton
             style="@style/button2"
-            android:onClick="openSignup"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:onClick="openSignup"
             android:text="SIGNUP">
 
         </com.google.android.material.button.MaterialButton>
 
     </LinearLayout>
 
-    <androidx.constraintlayout.widget.Guideline android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_begin="-45dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
